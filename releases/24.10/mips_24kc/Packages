@@ -273,8 +273,8 @@ URL: https://github.com/mossdef-org/pbr/
 Architecture: all
 Installed-Size: 276480
 Filename: pbr_1.2.4-r2_all.ipk
-Size: 65421
-SHA256sum: f942484c3af3b83dac143f47c48b427201b077b7b2409474519cd154f8e3ba3c
+Size: 65336
+SHA256sum: 2eb11d4d0a159f9c632d24d661e907944b656af22a69dec68f6d1c1c432289f7
 Description:  This service enables policy-based routing for WAN interfaces and various VPN tunnels.
  This version supports OpenWrt (23.05 and newer) with firewall4/nft.
 
