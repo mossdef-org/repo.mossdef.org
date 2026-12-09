@@ -8,8 +8,8 @@ CPE-ID: cpe:/a:mossdef:adblock-fast
 Architecture: all
 Installed-Size: 153600
 Filename: adblock-fast-1.2.5-3.ipk
-Size: 34896
-SHA256sum: 05f1fcfaaa63f6e6f4b7c065e75f4e7af1ac449ce6d58e35b2c5390bb57706e6
+Size: 35066
+SHA256sum: 040613a65fdc404a0f67c5574dc8dd219adcc9be840b5d8d43d94ff0cb2b1382
 Description:  Fast AdBlocking script to block ad or abuse/malware domains with Dnsmasq, SmartDNS or Unbound.
  Script supports local/remote list of domains and hosts-files for both block-listing and allow-listing.
  Please see https://docs.mossdef.org/adblock-fast/ for more information.
