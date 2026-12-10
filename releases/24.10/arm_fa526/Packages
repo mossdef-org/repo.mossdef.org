@@ -99,22 +99,6 @@ Size: 127063
 SHA256sum: 328dba488cf9765462487215d151e142e8aecadb95211f16a9db54fa0d98f984
 Description:  Provides Web UI for Yet Another Aria2c.
 
-Package: moci-addon-adblock-fast
-Version: 1.2.4-r4
-Depends: libc, moci, adblock-fast, rpcd-mod-ucode
-License: AGPL-3.0-or-later
-Section: admin
-URL: https://github.com/mossdef-org/luci-app-adblock-fast/
-Architecture: all
-Installed-Size: 92160
-Filename: moci-addon-adblock-fast-1.2.4-4.ipk
-Size: 22546
-SHA256sum: 8bfd70d2aac2703d9a6f417e270fdc4cdc5dbeb4f305f5437f78bd8d5032862e
-Description:  MoCI add-on providing a web UI for the adblock-fast service.
- Ships its own rpcd ucode backend (ubus object moci.adblock-fast) and an
- rpcd ACL, so it drives adblock-fast without LuCI installed. The MoCI
- equivalent of luci-app-adblock-fast.
-
 Package: moci-app-adblock-fast
 Version: 1.2.5-r5
 Depends: libc, moci, adblock-fast, rpcd-mod-ucode
