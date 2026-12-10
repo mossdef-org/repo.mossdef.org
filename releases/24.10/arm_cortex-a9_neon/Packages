@@ -31,7 +31,7 @@ Description:  Fast AdBlocking script to block ad or abuse/malware domains with D
  Please see https://docs.mossdef.org/adblock-fast/ for more information.
 
 Package: https-dns-proxy
-Version: 2026.07.21-r1
+Version: 2026.12.04-r1
 Depends: libc, libcares, libcurl4, libev, ca-bundle, jsonfilter, resolveip
 Conflicts: https_dns_proxy
 License: MIT
@@ -40,9 +40,9 @@ URL: https://github.com/mossdef-org/https-dns-proxy/
 CPE-ID: cpe:/a:mossdef:https-dns-proxy
 Architecture: arm_cortex-a9_neon
 Installed-Size: 102400
-Filename: https-dns-proxy-2026.07.21-1.ipk
-Size: 36150
-SHA256sum: 9ad5fe35f5af74f148880a91fff577105ba29ee090c8eea2f2f018e39676ff3d
+Filename: https-dns-proxy-2026.12.04-1.ipk
+Size: 38931
+SHA256sum: b2f17ddd52cfdbba8897ecf7e64616183294345dfe72705b7bd9a5d69651683a
 Description:  Light-weight DNS-over-HTTPS, non-caching translation proxy for the RFC 8484 DoH standard.
  It receives regular, unencrypted (UDP) DNS requests and resolves them via DoH resolver.
  Please see https://docs.mossdef.org/https-dns-proxy/ for more information.
@@ -57,8 +57,8 @@ CPE-ID: cpe:/a:mossdef:luci-app-adblock-fast
 Architecture: all
 Installed-Size: 92160
 Filename: luci-app-adblock-fast-1.2.5-5.ipk
-Size: 20728
-SHA256sum: 154c8c0b3457f3253dcbe86728deac9ee7d90ea083b999f7b2d1ff04b7791946
+Size: 20716
+SHA256sum: fb30f917663e1a6836c92ec8474f42d06eb3641cdbe436a190ecd3a83e304c76
 Description:  Provides Web UI for adblock-fast service.
 
 Package: luci-app-adblock-fast
