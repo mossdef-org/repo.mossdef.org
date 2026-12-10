@@ -14,22 +14,6 @@ Description:  Fast AdBlocking script to block ad or abuse/malware domains with D
  Script supports local/remote list of domains and hosts-files for both block-listing and allow-listing.
  Please see https://docs.mossdef.org/adblock-fast/ for more information.
 
-Package: adblock-fast
-Version: 1.2.5-r3
-Depends: libc, curl, ip, resolveip, ucode, ucode-mod-fs, ucode-mod-uci, ucode-mod-ubus, ucode-mod-uloop
-License: AGPL-3.0-or-later
-Section: net
-URL: https://github.com/mossdef-org/adblock-fast/
-CPE-ID: cpe:/a:mossdef:adblock-fast
-Architecture: all
-Installed-Size: 153600
-Filename: adblock-fast_1.2.5-r3_all.ipk
-Size: 34885
-SHA256sum: ac1fbea3a1c69c1d730fbe701ae3ab252963ffd4d4d5a8274cd4cbd164f63bbf
-Description:  Fast AdBlocking script to block ad or abuse/malware domains with Dnsmasq, SmartDNS or Unbound.
- Script supports local/remote list of domains and hosts-files for both block-listing and allow-listing.
- Please see https://docs.mossdef.org/adblock-fast/ for more information.
-
 Package: https-dns-proxy
 Version: 2026.12.04-r1
 Depends: libc, libcares, libcurl4, libev, ca-bundle, jsonfilter, resolveip
@@ -61,20 +45,6 @@ Size: 20716
 SHA256sum: fb30f917663e1a6836c92ec8474f42d06eb3641cdbe436a190ecd3a83e304c76
 Description:  Provides Web UI for adblock-fast service.
 
-Package: luci-app-adblock-fast
-Version: 1.2.5-r3
-Depends: libc, luci-base, adblock-fast, rpcd-mod-ucode
-License: AGPL-3.0-or-later
-Section: luci
-URL: https://docs.mossdef.org/adblock-fast/
-CPE-ID: cpe:/a:mossdef:luci-app-adblock-fast
-Architecture: all
-Installed-Size: 92160
-Filename: luci-app-adblock-fast_1.2.5-r3_all.ipk
-Size: 20645
-SHA256sum: ea8918176943e9b67cc3c5e32c1d8cc826b30a11dda506dac3b1e4fc545c0f70
-Description:  Provides Web UI for adblock-fast service.
-
 Package: luci-app-advanced-reboot
 Version: 1.1.2-r9
 Depends: libc, luci-base, jshn
@@ -87,20 +57,6 @@ Installed-Size: 71680
 Filename: luci-app-advanced-reboot-1.1.2-9.ipk
 Size: 13135
 SHA256sum: 46c6176b3a19339c6a2a189a54b0df1efd7c4665f9ba8a7c600c7d1c273e9b8c
-Description:  Provides Web UI (found under System/Advanced Reboot) to reboot supported Linksys and ZyXEL routers to an alternative partition. Also provides Web UI to shut down (power off) your device. Supported dual-partition routers are listed at https://docs.mossdef.org/luci-app-advanced-reboot/
-
-Package: luci-app-advanced-reboot
-Version: 1.1.2-r9
-Depends: libc, luci-base, jshn
-License: AGPL-3.0-or-later
-Section: luci
-URL: https://docs.mossdef.org/luci-app-advanced-reboot/
-CPE-ID: cpe:/a:mossdef:luci-app-advanced-reboot
-Architecture: all
-Installed-Size: 71680
-Filename: luci-app-advanced-reboot_1.1.2-r9_all.ipk
-Size: 13144
-SHA256sum: e974951df5dfb2b16c405c140324656a1251c7f1d4a0ba06e93de8d0db41bdb0
 Description:  Provides Web UI (found under System/Advanced Reboot) to reboot supported Linksys and ZyXEL routers to an alternative partition. Also provides Web UI to shut down (power off) your device. Supported dual-partition routers are listed at https://docs.mossdef.org/luci-app-advanced-reboot/
 
 Package: luci-app-https-dns-proxy
@@ -117,20 +73,6 @@ Size: 12799
 SHA256sum: 2ec5de172b4c16cb1c9fe959a06b2ba41d48a73545d0f81a116cba4b79b83e8a
 Description:  Provides Web UI for DNS Over HTTPS Proxy
 
-Package: luci-app-https-dns-proxy
-Version: 2026.07.21-r1
-Depends: libc, luci-base, https-dns-proxy
-License: AGPL-3.0-or-later
-Section: luci
-URL: https://docs.mossdef.org/https-dns-proxy/
-CPE-ID: cpe:/a:mossdef:luci-app-https-dns-proxy
-Architecture: all
-Installed-Size: 71680
-Filename: luci-app-https-dns-proxy_2026.07.21-r1_all.ipk
-Size: 12627
-SHA256sum: a15a7212dc0cfb92292a91f5548e7dd8613618a6ed480f3ec144f14985c1f701
-Description:  Provides Web UI for DNS Over HTTPS Proxy
-
 Package: luci-app-pbr
 Version: 1.2.4-r4
 Depends: libc, luci-base, rpcd-mod-ucode, pbr
@@ -142,19 +84,6 @@ Installed-Size: 51200
 Filename: luci-app-pbr-1.2.4-4.ipk
 Size: 11450
 SHA256sum: 849bcbf299f6c250a5ba86a765ca8390f30a0358857396add7fd03739fbe97fb
-Description:  Provides Web UI for Policy Based Routing Service.
-
-Package: luci-app-pbr
-Version: 1.2.4-r2
-Depends: libc, luci-base, rpcd-mod-ucode, pbr
-License: AGPL-3.0-or-later
-Section: luci
-URL: https://docs.mossdef.org/pbr/1.2.4/
-Architecture: all
-Installed-Size: 51200
-Filename: luci-app-pbr_1.2.4-r2_all.ipk
-Size: 11456
-SHA256sum: ecc5ee4ab0df9d1d81fbc93d847e16279551073e12c1b52466492a4418e7816a
 Description:  Provides Web UI for Policy Based Routing Service.
 
 Package: luci-app-yaaw
@@ -186,22 +115,6 @@ Description:  MoCI add-on providing a web UI for the adblock-fast service.
  rpcd ACL, so it drives adblock-fast without LuCI installed. The MoCI
  equivalent of luci-app-adblock-fast.
 
-Package: moci-addon-adblock-fast
-Version: 1.2.4-r4
-Depends: libc, moci, adblock-fast, rpcd-mod-ucode
-License: AGPL-3.0-or-later
-Section: admin
-URL: https://github.com/mossdef-org/luci-app-adblock-fast/
-Architecture: all
-Installed-Size: 92160
-Filename: moci-addon-adblock-fast_1.2.4-r4_all.ipk
-Size: 22555
-SHA256sum: 25614336b10ff151d27f80b113a0e17218467473a9a787002d896a4273fd987d
-Description:  MoCI add-on providing a web UI for the adblock-fast service.
- Ships its own rpcd ucode backend (ubus object moci.adblock-fast) and an
- rpcd ACL, so it drives adblock-fast without LuCI installed. The MoCI
- equivalent of luci-app-adblock-fast.
-
 Package: moci-app-adblock-fast
 Version: 1.2.5-r3
 Depends: libc, moci, adblock-fast, rpcd-mod-ucode
@@ -213,22 +126,6 @@ Installed-Size: 92160
 Filename: moci-app-adblock-fast-1.2.5-3.ipk
 Size: 22506
 SHA256sum: 74dca91d0cdf0e238138e95ec8151de720fc49137223af093f4e77257112b566
-Description:  MoCI add-on providing a web UI for the adblock-fast service.
- Ships its own rpcd ucode backend (ubus object moci.adblock-fast) and an
- rpcd ACL, so it drives adblock-fast without LuCI installed. The MoCI
- equivalent of luci-app-adblock-fast.
-
-Package: moci-app-adblock-fast
-Version: 1.2.5-r3
-Depends: libc, moci, adblock-fast, rpcd-mod-ucode
-License: AGPL-3.0-or-later
-Section: admin
-URL: https://github.com/mossdef-org/luci-app-adblock-fast/
-Architecture: all
-Installed-Size: 92160
-Filename: moci-app-adblock-fast_1.2.5-r3_all.ipk
-Size: 22516
-SHA256sum: 2089181df57c155076c95bec1cccb1e2ceded812a4aee5d61e19db7315f7c86d
 Description:  MoCI add-on providing a web UI for the adblock-fast service.
  Ships its own rpcd ucode backend (ubus object moci.adblock-fast) and an
  rpcd ACL, so it drives adblock-fast without LuCI installed. The MoCI
@@ -261,20 +158,6 @@ Installed-Size: 276480
 Filename: pbr-1.2.4-4.ipk
 Size: 66213
 SHA256sum: 6a37547dda21f3cd716ec3c5a32afffc54c1d5c627bed15d4b3cb1c3902135f3
-Description:  This service enables policy-based routing for WAN interfaces and various VPN tunnels.
- This version supports OpenWrt (23.05 and newer) with firewall4/nft.
-
-Package: pbr
-Version: 1.2.4-r2
-Depends: libc, ip-full, jshn, resolveip, ucode, ucode-mod-fs, ucode-mod-uci, ucode-mod-ubus, kmod-nft-core, kmod-nft-nat, nftables-json
-License: AGPL-3.0-or-later
-Section: net
-URL: https://github.com/mossdef-org/pbr/
-Architecture: all
-Installed-Size: 276480
-Filename: pbr_1.2.4-r2_all.ipk
-Size: 65336
-SHA256sum: 2eb11d4d0a159f9c632d24d661e907944b656af22a69dec68f6d1c1c432289f7
 Description:  This service enables policy-based routing for WAN interfaces and various VPN tunnels.
  This version supports OpenWrt (23.05 and newer) with firewall4/nft.
 
