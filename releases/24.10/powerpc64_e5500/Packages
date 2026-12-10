@@ -41,8 +41,8 @@ CPE-ID: cpe:/a:mossdef:https-dns-proxy
 Architecture: powerpc64_e5500
 Installed-Size: 174080
 Filename: https-dns-proxy-2026.07.21-1.ipk
-Size: 39592
-SHA256sum: dd518af2970db5000850468d7d691e11e36eed66dbdf73c450fb5865da2b783f
+Size: 39715
+SHA256sum: eefca9064dc5cd449233095d7060138d3892552f2521a3b77fdd2c7a83579f46
 Description:  Light-weight DNS-over-HTTPS, non-caching translation proxy for the RFC 8484 DoH standard.
  It receives regular, unencrypted (UDP) DNS requests and resolves them via DoH resolver.
  Please see https://docs.mossdef.org/https-dns-proxy/ for more information.
