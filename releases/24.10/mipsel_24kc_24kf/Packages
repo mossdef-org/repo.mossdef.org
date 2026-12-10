@@ -104,7 +104,7 @@ SHA256sum: e974951df5dfb2b16c405c140324656a1251c7f1d4a0ba06e93de8d0db41bdb0
 Description:  Provides Web UI (found under System/Advanced Reboot) to reboot supported Linksys and ZyXEL routers to an alternative partition. Also provides Web UI to shut down (power off) your device. Supported dual-partition routers are listed at https://docs.mossdef.org/luci-app-advanced-reboot/
 
 Package: luci-app-https-dns-proxy
-Version: 2026.07.21-r1
+Version: 2026.12.04-r1
 Depends: libc, luci-base, https-dns-proxy
 License: AGPL-3.0-or-later
 Section: luci
@@ -112,9 +112,9 @@ URL: https://docs.mossdef.org/https-dns-proxy/
 CPE-ID: cpe:/a:mossdef:luci-app-https-dns-proxy
 Architecture: all
 Installed-Size: 71680
-Filename: luci-app-https-dns-proxy-2026.07.21-1.ipk
-Size: 12788
-SHA256sum: 68e4ac260c981e6ca57eeb0733e1c6a6ccbdcab12bb733a3a132d9b45eae3806
+Filename: luci-app-https-dns-proxy-2026.12.04-1.ipk
+Size: 12799
+SHA256sum: 2ec5de172b4c16cb1c9fe959a06b2ba41d48a73545d0f81a116cba4b79b83e8a
 Description:  Provides Web UI for DNS Over HTTPS Proxy
 
 Package: luci-app-https-dns-proxy
