@@ -23,10 +23,10 @@ Section: net
 URL: https://github.com/mossdef-org/https-dns-proxy/
 CPE-ID: cpe:/a:mossdef:https-dns-proxy
 Architecture: mipsel_74kc
-Installed-Size: 102400
+Installed-Size: 112640
 Filename: https-dns-proxy-2026.12.04-1.ipk
-Size: 37613
-SHA256sum: eaec1a1df63af5d495cbe5e6ed1b9d8943f0ae26c23dde9d186e1dfef9d8c46b
+Size: 37839
+SHA256sum: 3f7ee3ccb48d17e0c29fb0cd03f80577d17be417c42441b5f28ef57eaf28caaa
 Description:  Light-weight DNS-over-HTTPS, non-caching translation proxy for the RFC 8484 DoH standard.
  It receives regular, unencrypted (UDP) DNS requests and resolves them via DoH resolver.
  Please see https://docs.mossdef.org/https-dns-proxy/ for more information.
