@@ -82,8 +82,8 @@ URL: https://docs.mossdef.org/pbr/1.2.5/
 Architecture: all
 Installed-Size: 51200
 Filename: luci-app-pbr-1.2.5-1.ipk
-Size: 11333
-SHA256sum: 850fb94a1febf8adb3111652a68b11dc3227379d3184e935fee2dec9328807c8
+Size: 11486
+SHA256sum: 8807c65b9fbfcdc1c390038bbe588ad34e1ed5d756f4ba945d351bc0a223d4bb
 Description:  Provides Web UI for Policy Based Routing Service.
 
 Package: luci-app-yaaw
