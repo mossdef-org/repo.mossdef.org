@@ -74,16 +74,16 @@ SHA256sum: 2ec5de172b4c16cb1c9fe959a06b2ba41d48a73545d0f81a116cba4b79b83e8a
 Description:  Provides Web UI for DNS Over HTTPS Proxy
 
 Package: luci-app-pbr
-Version: 1.2.4-r4
+Version: 1.2.5-r1
 Depends: libc, luci-base, rpcd-mod-ucode, pbr
 License: AGPL-3.0-or-later
 Section: luci
-URL: https://docs.mossdef.org/pbr/1.2.4/
+URL: https://docs.mossdef.org/pbr/1.2.5/
 Architecture: all
 Installed-Size: 51200
-Filename: luci-app-pbr-1.2.4-4.ipk
-Size: 11450
-SHA256sum: 849bcbf299f6c250a5ba86a765ca8390f30a0358857396add7fd03739fbe97fb
+Filename: luci-app-pbr-1.2.5-1.ipk
+Size: 11452
+SHA256sum: 762a938910c5e7b7a0416d76de2164feee505380d6045d960f97a5dfcacdfc0f
 Description:  Provides Web UI for Policy Based Routing Service.
 
 Package: luci-app-yaaw
@@ -132,16 +132,16 @@ Description:  Multiwan hotplug script with connection tracking support using nft
  firewall4/nftables integration.
 
 Package: pbr
-Version: 1.2.4-r4
+Version: 1.2.5-r1
 Depends: libc, ip-full, jshn, resolveip, ucode, ucode-mod-fs, ucode-mod-uci, ucode-mod-ubus, kmod-nft-core, kmod-nft-nat, nftables-json, firewall4
 License: AGPL-3.0-or-later
 Section: net
 URL: https://github.com/mossdef-org/pbr/
 Architecture: all
 Installed-Size: 276480
-Filename: pbr-1.2.4-4.ipk
-Size: 66213
-SHA256sum: 6a37547dda21f3cd716ec3c5a32afffc54c1d5c627bed15d4b3cb1c3902135f3
+Filename: pbr-1.2.5-1.ipk
+Size: 66217
+SHA256sum: a4c39057f7e6ed3d44e70da0ff2882a4af723d74a99f083eb6a8a0499fa42619
 Description:  This service enables policy-based routing for WAN interfaces and various VPN tunnels.
  This version supports OpenWrt (23.05 and newer) with firewall4/nft.
 
