@@ -69,8 +69,8 @@ CPE-ID: cpe:/a:mossdef:luci-app-https-dns-proxy
 Architecture: all
 Installed-Size: 71680
 Filename: luci-app-https-dns-proxy-2026.12.04-1.ipk
-Size: 12799
-SHA256sum: 2ec5de172b4c16cb1c9fe959a06b2ba41d48a73545d0f81a116cba4b79b83e8a
+Size: 12675
+SHA256sum: a850dc448934dc61287305721d5064a01dcef7c841886d68a4cc274313bed903
 Description:  Provides Web UI for DNS Over HTTPS Proxy
 
 Package: luci-app-pbr
