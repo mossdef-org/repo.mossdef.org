@@ -32,7 +32,7 @@ Description:  Light-weight DNS-over-HTTPS, non-caching translation proxy for the
  Please see https://docs.mossdef.org/https-dns-proxy/ for more information.
 
 Package: luci-app-adblock-fast
-Version: 1.2.5-r5
+Version: 1.2.5-r9
 Depends: libc, luci-base, adblock-fast, rpcd-mod-ucode
 License: AGPL-3.0-or-later
 Section: luci
@@ -40,9 +40,9 @@ URL: https://docs.mossdef.org/adblock-fast/
 CPE-ID: cpe:/a:mossdef:luci-app-adblock-fast
 Architecture: all
 Installed-Size: 92160
-Filename: luci-app-adblock-fast-1.2.5-5.ipk
-Size: 20716
-SHA256sum: fb30f917663e1a6836c92ec8474f42d06eb3641cdbe436a190ecd3a83e304c76
+Filename: luci-app-adblock-fast-1.2.5-9.ipk
+Size: 20817
+SHA256sum: 7895536bd3efa5b5e9440911c3fbe2411bc06cf1d0d7d0be94e7d3ab6f0f358e
 Description:  Provides Web UI for adblock-fast service.
 
 Package: luci-app-advanced-reboot
