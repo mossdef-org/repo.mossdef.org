@@ -14,9 +14,11 @@ exclude:            # discovered, but never published to repo.mossdef.org
 
 branch:             # gating branch when it isn't "main" — the branch whose build
                     # produces the LATEST release (what sync publishes). pbr's latest
-                    # release currently comes from 1.2.3.
-  pbr: "1.2.3"
-  luci-app-pbr: "1.2.3"
+                    # release currently comes from 1.2.5.
+  adblock-fast: "1.2.5"
+  luci-app-adblock-fast: "1.2.5"
+  pbr: "1.2.5"
+  luci-app-pbr: "1.2.5"
   sunwait: "0.9.1"
 
 only_2512:          # publish the 25.12 apk line only (skip the 24.10 opkg line)
