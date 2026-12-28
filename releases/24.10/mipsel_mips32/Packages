@@ -15,7 +15,7 @@ Description:  Fast AdBlocking script to block ad or abuse/malware domains with D
  Please see https://docs.mossdef.org/adblock-fast/ for more information.
 
 Package: https-dns-proxy
-Version: 2026.12.04-r3
+Version: 2026.12.04-r4
 Depends: libc, libcares, libcurl4, libev, ca-bundle, jsonfilter, resolveip
 Conflicts: https_dns_proxy
 License: MIT
@@ -23,10 +23,10 @@ Section: net
 URL: https://github.com/mossdef-org/https-dns-proxy/
 CPE-ID: cpe:/a:mossdef:https-dns-proxy
 Architecture: mipsel_mips32
-Installed-Size: 174080
-Filename: https-dns-proxy-2026.12.04-3.ipk
-Size: 40292
-SHA256sum: 6e29c6eec163a2143616fe097d478f1029fb07784ec7d092874a10acd66e2acd
+Installed-Size: 184320
+Filename: https-dns-proxy-2026.12.04-4.ipk
+Size: 41200
+SHA256sum: 61978d6690500062697e7bb2c69de0733c84b0d8f3355088ed2c837590a506e2
 Description:  Light-weight DNS-over-HTTPS, non-caching translation proxy for the RFC 8484 DoH standard.
  It receives regular, unencrypted (UDP) DNS requests and resolves them via DoH resolver.
  Please see https://docs.mossdef.org/https-dns-proxy/ for more information.
